@@ -1,0 +1,48 @@
+{
+  "name": "Video",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Titel van de video"
+    },
+    "youtube_url": {
+      "type": "string",
+      "description": "YouTube URL van de video"
+    },
+    "description": {
+      "type": "string",
+      "description": "Beschrijving van de video"
+    },
+    "tag": {
+      "type": "string",
+      "enum": [
+        "Minecraft",
+        "Roblox",
+        "Collab",
+        "Unboxing",
+        "Gaming",
+        "Shorts"
+      ],
+      "description": "Categorie tag"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "video",
+        "short"
+      ],
+      "default": "video",
+      "description": "Type content: normale video of short"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Toon op de homepage"
+    }
+  },
+  "required": [
+    "title",
+    "youtube_url"
+  ]
+}

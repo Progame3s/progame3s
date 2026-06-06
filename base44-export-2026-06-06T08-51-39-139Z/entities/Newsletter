@@ -1,0 +1,27 @@
+{
+  "name": "Newsletter",
+  "type": "object",
+  "properties": {
+    "subject": {
+      "type": "string",
+      "description": "Onderwerp van de nieuwsbrief"
+    },
+    "content": {
+      "type": "string",
+      "description": "Inhoud van de nieuwsbrief"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "sent"
+      ],
+      "default": "draft",
+      "description": "Status van de nieuwsbrief"
+    }
+  },
+  "required": [
+    "subject",
+    "content"
+  ]
+}

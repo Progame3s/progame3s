@@ -1,0 +1,15 @@
+{
+  "name": "ChannelStats",
+  "type": "object",
+  "properties": {
+    "subscribers": {
+      "type": "number",
+      "description": "Aantal YouTube abonnees"
+    },
+    "video_count": {
+      "type": "number",
+      "description": "Aantal video's op het kanaal"
+    }
+  },
+  "required": []
+}
